@@ -1,0 +1,11 @@
+# R workspace files
+.RData
+.Rhistory
+.RDataTmp*
+
+# RStudio files
+.Rproj.user/
+
+# OS files
+.DS_Store
+Thumbs.db
